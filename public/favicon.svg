@@ -1,0 +1,57 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 256 256"
+  width="32"
+  height="32"
+  role="img"
+  aria-label="Password Generator Icon"
+>
+  <defs>
+    <linearGradient id="pgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#facc15"/>
+      <stop offset="100%" stop-color="#f97316"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded square container -->
+  <rect
+    x="16"
+    y="16"
+    width="224"
+    height="224"
+    rx="48"
+    fill="none"
+    stroke="url(#pgGradient)"
+    stroke-width="18"
+  />
+
+  <!-- Lock body -->
+  <rect
+    x="88"
+    y="112"
+    width="80"
+    height="80"
+    rx="12"
+    fill="url(#pgGradient)"
+  />
+
+  <!-- Lock shackle -->
+  <path
+    d="M104 112v-24a24 24 0 0 1 48 0v24"
+    fill="none"
+    stroke="#ffffff"
+    stroke-width="16"
+    stroke-linecap="round"
+  />
+
+  <!-- Randomness symbol inside lock -->
+  <text
+    x="128"
+    y="160"
+    text-anchor="middle"
+    font-size="36"
+    font-weight="700"
+    font-family="Inter, Segoe UI, Arial, sans-serif"
+    fill="#ffffff"
+  >*</text>
+</svg>
